@@ -1,0 +1,40 @@
+# ==============================
+# Frontend (Angular)
+# ==============================
+frontend/node_modules/
+frontend/dist/
+frontend/out-tsc/
+frontend/.angular/
+frontend/.vscode/
+frontend/src/environments/*.ts
+frontend/npm-debug.log*
+frontend/package-lock.json
+frontend/.DS_Store
+
+# ==============================
+# Backend (PHP / Composer)
+# ==============================
+backend/vendor/
+backend/*.log
+backend/*.cache
+backend/.env
+backend/composer.lock
+backend/.DS_Store
+backend/.vscode/
+backend/.idea/
+
+# ==============================
+# System / OS
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Optional / IDE
+# ==============================
+*.sublime-workspace
+*.sublime-project
+*.iml
+.vscode/
+.idea/
+*.swp

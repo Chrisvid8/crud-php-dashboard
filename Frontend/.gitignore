@@ -1,0 +1,13 @@
+# Node modules
+node_modules/
+
+# Angular build
+dist/
+out-tsc/
+
+# Environment files
+src/environments/*.ts
+
+# PHP temp/cache files
+*.log
+*.cache
